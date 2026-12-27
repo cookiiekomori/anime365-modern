@@ -41,3 +41,10 @@ Anime365 Modern is a custom dark theme and companion userscript with a redesigne
 Install the CSS in Stylus and the JavaScript in Tampermonkey. Disable any previous Anime365 styles and scripts to avoid conflicts.
 
 
+## Сообщество / Community
+
+[![Discord — ATRIUM](https://img.shields.io/badge/DISCORD-ATRIUM-7C2437?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZSUpv25GRz)
+
+Общение, аниме, игры и обсуждение авторских проектов — [присоединиться к ATRIUM](https://discord.gg/ZSUpv25GRz).
+
+Chat, anime, gaming and community projects — [join ATRIUM](https://discord.gg/ZSUpv25GRz).
