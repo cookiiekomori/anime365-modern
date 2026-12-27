@@ -43,7 +43,7 @@ Install the CSS in Stylus and the JavaScript in Tampermonkey. Disable any previo
 
 ## Сообщество / Community
 
-[![Discord — ATRIUM](https://img.shields.io/badge/DISCORD-ATRIUM-7C2437?style=for-the-badge&logo=discord&logoColor=white)](https://discord.gg/ZSUpv25GRz)
+[![Discord — ATRIUM](https://raw.githubusercontent.com/cookiiekomori/akki-media/main/badges/atrium-members.svg)](https://discord.gg/ZSUpv25GRz)
 
 Общение, аниме, игры и обсуждение авторских проектов — [присоединиться к ATRIUM](https://discord.gg/ZSUpv25GRz).
 
