@@ -1,5 +1,7 @@
 # Anime365 Modern
 
+![Anime365 Modern](cover.jpg)
+
 Пользовательское оформление Anime365: тёмный графитовый интерфейс с фиолетовыми акцентами, боковая навигация, обновлённые карточки, поиск и собственный фон.
 
 ## Возможности
@@ -9,6 +11,16 @@
 - Пропуск опенинга на 60–150 секунд с выбором длительности правой кнопкой мыши.
 - Переход к следующей серии через штатную навигацию сайта.
 - Кнопки плеера скрываются вместе с его панелью управления.
+
+## Концепты интерфейса
+
+**Главная страница**
+
+![Концепт главной страницы](home-preview.jpg)
+
+**Проигрыватель**
+
+![Концепт проигрывателя](player-preview.jpg)
 
 ## Установка
 
@@ -27,3 +39,4 @@
 Anime365 Modern is a custom dark theme and companion userscript with a redesigned desktop navigation, embedded wallpaper and logo, configurable opening skip, and native next-episode navigation.
 
 Install the CSS in Stylus and the JavaScript in Tampermonkey. Disable any previous Anime365 styles and scripts to avoid conflicts.
+
