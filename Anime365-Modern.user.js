@@ -1,7 +1,9 @@
 // ==UserScript==
 // @name         Anime365 Modern Companion
 // @namespace    https://github.com/cookiiekomori
-// @version      2.0.6
+// @version      2.0.7
+// @updateURL    https://raw.githubusercontent.com/cookiiekomori/anime365-modern/main/Anime365-Modern.user.js
+// @downloadURL  https://raw.githubusercontent.com/cookiiekomori/anime365-modern/main/Anime365-Modern.user.js
 // @description  Навигация, пропуск опенинга и переход к следующей серии.
 // @match        https://smotret-anime.com/*
 // @match        https://smotret-anime.org/*
