@@ -1,7 +1,7 @@
 // ==UserScript==
 // @name         Anime365 Modern Companion
 // @namespace    https://github.com/cookiiekomori
-// @version      2.0.5
+// @version      2.0.6
 // @description  Навигация, пропуск опенинга и переход к следующей серии.
 // @match        https://smotret-anime.com/*
 // @match        https://smotret-anime.org/*
@@ -206,7 +206,14 @@
       form.append(input,submit);
       nav.querySelector('#logo-container')?.after(form);
     }
-    const originalHome = document.querySelector('.m-catalog-search')?.closest('.section');
+    // The full title-search page uses the same class and its section also contains the results.
+    // Hide only the redundant standalone search on the homepage; never hide a results section.
+    const searchSection = document.querySelector('.m-catalog-search')?.closest('.section');
+    const originalHome = location.pathname === '/' && !new URLSearchParams(location.search).has('q') &&
+      searchSection && !searchSection.querySelector('.list-view, .m-catalog-item') ? searchSection : null;
+    for (const section of document.querySelectorAll('.a365-home-search-original')) {
+      if (section !== originalHome) section.classList.remove('a365-home-search-original');
+    }
     originalHome?.classList.add('a365-home-search-original');
 
     let aside = document.querySelector('.a365-sidebar');
